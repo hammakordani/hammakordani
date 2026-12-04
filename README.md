@@ -50,10 +50,25 @@ AEGIS OS is in private development, with no public download yet. **[Explore the 
 
 ## Other projects
 
+**Security and systems**
+
 | Project | Description | Built with |
 |---|---|---|
-| [Humanity Museum MCP server](https://github.com/hammakordani/musee-reussites-mcp) | Lets AI assistants search, book and guide visitors through a museum website. Sensitive actions need human approval. Made for Nuit de l'Info 2026 with team 5schneider. | JavaScript, Node.js, MCP |
-| [WebV](https://github.com/hammakordani/WebV) | Desktop tool for web reconnaissance and vulnerability testing on authorized targets, with report export. | Python, Tkinter, SQLMap |
+| [Humanity Museum — Nova AI guide](https://github.com/hammakordani/musee-reussites-mcp) | An MCP server that lets an AI assistant search, book and guide visitors through a museum website in real time. Sensitive actions need human approval. Built for Nuit de l'Info 2026 with team 5schneider. | JavaScript, Node.js, MCP |
+| [WebV](https://github.com/hammakordani/WebV) | Desktop tool for web reconnaissance and vulnerability testing on authorized targets, with JSON and HTML report export. | Python, Tkinter, SQLMap |
+| [Recon Tool v2](https://github.com/hammakordani/Recon_toolv2) | Tool for network reconnaissance and for simulating and detecting local-network attacks in a home lab. | Python, Scapy |
+| NetShield | Linux privacy suite for timed MAC-address rotation, IP and geolocation checks, and a one-click reset to the original hardware address, with a desktop GUI and a CLI. | Python, PyQt |
+| DedSec OS | An earlier Debian live-build operating system experiment, which led to AEGIS OS. | Debian Live Build, Bash |
+
+**Web and software**
+
+| Project | Description | Built with |
+|---|---|---|
+| [Humanity Museum 2046](https://github.com/majdoubmohamedrayen-maker/humanity-museum-2046) | Bilingual interactive museum of 40 years of innovation, with a timeline, themed rooms and live search. Team project for Nuit de l'Info 2026. | React, TypeScript, Vite |
+| Job platform | A web application with job listings, applications and image management, built on a controller–entity–repository structure. | Symfony 8, PHP, Doctrine, Twig |
+| Bank agency manager | An object-oriented banking model with accounts, overdrafts, savings interest and a persisted transaction history. | Java 17, JDBC, MySQL |
+
+> Most of my security tools are for systems I own or am allowed to test. Some projects above are kept in private or local repositories and can be shown on request.
 
 ## Skills
 
