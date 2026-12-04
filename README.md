@@ -12,26 +12,41 @@ Monastir, Tunisia
 
 ## About me
 
-I study Computer Engineering at Polytech Monastir and focus on cybersecurity, Linux systems and Python automation. My main project is **AEGIS OS**, a Debian-based desktop operating system for everyday use, privacy and learning defensive security.
+I study Computer Engineering at Polytech Monastir and focus on cybersecurity, Linux systems and Python automation. My goal is to become a penetration tester. I am currently building **AEGIS OS**, a Debian-based operating system for everyday use, gaming and learning cybersecurity.
 
 **I am looking for an internship** in cybersecurity, networking or software development.
 
-## Main project: AEGIS OS
+## Current project: AEGIS OS
 
-[![AEGIS OS desktop](https://raw.githubusercontent.com/hammakordani/AEGIS-README/main/screenshots/01-daily-desktop.jpg)](https://github.com/hammakordani/AEGIS-README)
+**One operating system, three modes, for everyone.** Work, play and learn cybersecurity on the same computer, and switch modes in one click without restarting.
 
-> **The goal:** one operating system that is easy enough for everyday life and honest enough to trust with your security.
+[![AEGIS OS in Daily mode, with live system and network cards](https://raw.githubusercontent.com/hammakordani/AEGIS-README/main/screenshots/53-live-desktop-install-aegis-os.jpg)](https://github.com/hammakordani/AEGIS-README)
 
-AEGIS OS is built on Debian 13 and KDE Plasma 6. One desktop offers three modes: **Daily**, **Gaming** and **Cyber**, a separate space for authorized security learning.
+| Gaming mode | Cyber mode |
+|:---:|:---:|
+| ![AEGIS OS in Gaming mode](https://raw.githubusercontent.com/hammakordani/AEGIS-README/main/screenshots/10-gaming-desktop.jpg) | ![AEGIS OS in Cyber mode](https://raw.githubusercontent.com/hammakordani/AEGIS-README/main/screenshots/02-cyber-desktop.jpg) |
 
-| Stage | Scope |
-|---|---|
-| **Working in development builds** | Three modes, Security Center, isolated virtual labs, and an installer with disk encryption, tested in virtual machines |
-| **Now** | Testing the newest installable image on a real laptop |
-| **Before 1.0** | Windows app support through Wine, signed updates, a supported-hardware list |
-| **After 1.0** | An AI assistant limited to authorized security work, and an amnesic live mode |
+### How you would use it
 
-AEGIS OS is in private development, with no public download yet. **[See the screenshots, test results and full roadmap →](https://github.com/hammakordani/AEGIS-README)**
+| You are | Use | What you get |
+|---|---|---|
+| **A student or everyday user** | Daily mode | A fast, clean desktop with the firewall on from the first start and no telemetry |
+| **A gamer** | Gaming mode | A performance profile, quiet notifications and one hub for your game launchers |
+| **A cybersecurity learner** | Cyber mode | Guided tools such as Wireshark and Nmap, and isolated virtual machines to practise on |
+| **Anyone who values privacy** | Any mode | A private browsing session, Tor Browser and a live map of where your connections go |
+
+### What I have built so far
+
+- **Security Center:** nine areas showing real data from the computer, never sent anywhere
+- **Virtual Lab:** practice machines that are offline by default
+- **Installer:** full-disk encryption, and installation next to Windows, both tested in virtual machines
+
+### What comes next
+
+- **AI assistant (planned):** explains security work step by step, stays within authorized targets and asks before every impactful action
+- **Windows apps and signed updates (planned):** both are part of the 1.0 release
+
+AEGIS OS is in private development, with no public download yet. **[Explore the screenshots, test results and roadmap →](https://github.com/hammakordani/AEGIS-README)**
 
 ## Other projects
 
