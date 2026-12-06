@@ -46,6 +46,14 @@ I study Computer Engineering at Polytech Monastir and focus on cybersecurity, Li
 - **AI assistant (planned):** explains security work step by step, stays within authorized targets and asks before every impactful action
 - **Windows apps and signed updates (planned):** both are part of the 1.0 release
 
+### Long-term vision: AEGIS ONE
+
+**What if your entire computer could fit in your pocket?** AEGIS ONE is my long-term hardware ambition for AEGIS: a pocket-sized intelligent computer that works as a phone and expands into a full workstation, with local AI and security at its core. It is a concept and a research goal, not a product, and AEGIS OS is where it starts.
+
+[![AEGIS ONE: the 60-second vision film](https://raw.githubusercontent.com/hammakordani/AEGIS-README/main/assets/aegis-one-thumbnail.jpg)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_1080p.mp4)
+
+▶️ **[Watch the 60-second vision film](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_1080p.mp4)** · 📱 [Vertical version](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_9x16.mp4) · [About the vision](https://github.com/hammakordani/AEGIS-README#-the-aegis-one-vision-film)
+
 AEGIS OS is in private development, with no public download yet. **[Explore the screenshots, test results and roadmap →](https://github.com/hammakordani/AEGIS-README)**
 
 ## Other projects
