@@ -54,6 +54,8 @@ I study Computer Engineering at Polytech Monastir and focus on cybersecurity, Li
 
 ▶️ **[Watch the 60-second vision film](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_16x9_1080p.mp4)** · 📱 [Vertical version](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_60s_9x16.mp4) · [About the vision](https://github.com/hammakordani/AEGIS-README#-the-aegis-one-vision-film)
 
+🌍 **New: [AEGIS ONE from space, a 15-second teaser](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-one_from-space_15s_9x16.mp4)** (vertical). Concept 01 falls from orbit and lands right in front of you. It is a concept visualization, not an existing product.
+
 AEGIS OS is in private development, with no public download yet. **[Explore the screenshots, test results and roadmap →](https://github.com/hammakordani/AEGIS-README)**
 
 ## Other projects
