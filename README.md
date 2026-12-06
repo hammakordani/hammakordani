@@ -46,6 +46,8 @@ I study Computer Engineering at Polytech Monastir and focus on cybersecurity, Li
 - **AI assistant (planned):** explains security work step by step, stays within authorized targets and asks before every impactful action
 - **Windows apps and signed updates (planned):** both are part of the 1.0 release
 
+📣 **New ad: [AEGIS OS asks before it acts (0:15, vertical)](https://github.com/hammakordani/AEGIS-README/releases/download/aegis-one-vision/aegis-os_ad_asks-first_15s_9x16.mp4)**: system changes need your password, and a wrong password changes nothing. Every scene is a real AEGIS OS screen from my test systems. [More about the ads and the 8-second versions](https://github.com/hammakordani/AEGIS-README#-aegis-os-ads-asks-before-it-acts)
+
 ### Long-term vision: AEGIS ONE
 
 **What if your entire computer could fit in your pocket?** AEGIS ONE is my long-term hardware ambition for AEGIS: a pocket-sized intelligent computer that works as a phone and expands into a full workstation, with local AI and security at its core. It is a concept and a research goal, not a product, and AEGIS OS is where it starts.
